@@ -19,56 +19,88 @@ a{color:#1967d2;overflow-wrap:anywhere}footer{padding:0 20px 32px;color:#5f6368;
 <main>
 <section lang="ko">
 <h2>개인정보처리방침</h2>
-<p>Multi Folder Player(이하 “앱”)는 이용자의 개인정보와 기기 정보를 중요하게 생각합니다. 이 방침은 앱 및 Google AdMob 광고 기능을 이용할 때 정보가 어떻게 접근·처리될 수 있는지 설명합니다.</p>
-<div class="notice"><b>중요 안내</b><br>앱은 음악 재생을 위해 Android가 허용하는 범위에서 기기에 저장된 음악 파일과 폴더 정보에 접근할 수 있습니다. Google AdMob 광고 SDK는 광고 제공 및 측정 등을 위해 기기와 광고 관련 정보를 처리할 수 있습니다.</div>
+<p>Multi Folder Player(이하 “앱”)는 이용자의 개인정보와 기기 정보를 중요하게 생각합니다. 이 방침은 앱의 음악 재생 기능과 Google AdMob, Firebase Analytics 및 Firebase Crashlytics 등 제3자 서비스를 이용할 때 정보가 어떻게 접근·처리될 수 있는지 설명합니다.</p>
+<div class="notice"><b>중요 안내</b><br>앱은 음악 재생을 위해 이용자가 선택하고 Android가 허용한 기기의 음악 파일 및 폴더에 접근합니다. Google AdMob은 광고 관련 정보를, Firebase Analytics는 앱 사용 및 기능 이용 이벤트를, Firebase Crashlytics는 앱 오류 및 비정상 종료 관련 진단 정보를 처리할 수 있습니다. 앱 운영자가 별도 서버에 음악 파일이나 폴더 목록을 업로드하는 기능은 제공하지 않습니다.</div>
+
 <h3>1. 앱 운영자 및 문의</h3>
 <ul><li>앱 이름: Multi Folder Player</li><li>개인정보 문의: <a href="mailto:propar@gmail.com">propar@gmail.com</a></li></ul>
+
 <h3>2. 앱 기능을 위한 기기 내 정보 접근</h3>
-<p>앱은 이용자가 접근을 허용한 기기 내 음악 파일 및 폴더 정보를 표시하고 재생하기 위해 관련 미디어 정보에 접근할 수 있습니다. 이 정보는 음악 재생 기능 제공에 사용됩니다.</p>
-<p>앱이 음악 파일 내용이나 파일 목록을 서버로 전송하는 기능을 제공한다면, 실제 전송 항목·목적·수신자·보관 기간을 확인하여 이 방침을 수정해야 합니다.</p>
-<h3>3. 광고 및 제3자 서비스(Google AdMob)</h3>
-<p>앱은 Google Mobile Ads SDK를 통해 Google AdMob 광고를 표시합니다. Google 및 광고 기술 제공업체는 광고 제공, 광고 빈도 관리, 광고 성과 측정, 부정행위 방지 및 서비스 개선을 위해 다음과 같은 정보를 처리할 수 있습니다.</p>
+<p>앱은 이용자가 접근을 허용한 기기 내 음악 파일 및 폴더 정보를 표시하고 재생하기 위해 관련 미디어 정보에 접근할 수 있습니다. 폴더 선택 권한 및 음악 접근은 음악 재생 기능 제공을 위한 목적으로 사용됩니다. 음악 파일 자체와 이용자가 선택한 폴더의 콘텐츠는 앱 운영자의 서버로 전송하지 않습니다.</p>
+<p>앱 설정 및 재생 상태 등 일부 정보는 기능 제공을 위해 이용자 기기에 저장될 수 있습니다.</p>
+
+<h3>3. 광고 및 제3자 서비스(Google AdMob 및 UMP)</h3>
+<p>앱은 Google Mobile Ads SDK를 통해 Google AdMob 광고를 표시하고, Google User Messaging Platform(UMP)을 통해 해당 지역에서 필요한 동의 또는 개인정보 선택 화면을 제공할 수 있습니다. Google 및 광고 기술 제공업체는 광고 제공, 광고 빈도 관리, 광고 성과 측정, 부정행위 방지 및 서비스 개선을 위해 다음과 같은 정보를 처리할 수 있습니다.</p>
 <ul><li>광고 식별자 및 기기 식별자</li><li>IP 주소 및 대략적인 위치 정보</li><li>기기·앱 정보, 운영체제 및 광고 상호작용 정보</li><li>진단 및 광고 성과 측정 정보</li></ul>
-<p>실제 처리 정보는 기기 설정, 지역, 동의 상태 및 Google 서비스 구성에 따라 달라질 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침</a> 및 <a href="https://support.google.com/admob/answer/6128543?hl=ko" target="_blank" rel="noopener">AdMob 게시자 개인정보 안내</a>를 확인하세요.</p>
-<h3>4. 광고 개인정보 선택 및 동의</h3>
-<p>앱은 Google User Messaging Platform(UMP)을 이용하여 적용되는 지역의 개인정보 보호 규정에 따라 동의 또는 개인정보 선택 화면을 표시할 수 있습니다. 이용자는 표시되는 화면에서 선택을 관리할 수 있으며, 앱에 개인정보 옵션 메뉴가 제공되는 경우 해당 메뉴에서 선택을 다시 확인하거나 변경할 수 있습니다.</p>
-<h3>5. 정보의 공유</h3>
-<p>광고 기능 제공을 위해 Google 및 관련 광고 기술 제공업체가 위에 설명한 정보를 처리할 수 있습니다. 앱에 다른 제3자 정보 공유 기능이 추가되면 실제 동작에 맞게 이 방침을 갱신합니다.</p>
-<h3>6. 보관 및 삭제</h3>
-<p>기기에 저장된 음악 파일은 이용자의 기기에 남으며 이용자가 직접 관리할 수 있습니다. 광고 관련 정보의 보관 및 삭제는 Google 및 관련 광고 기술 제공업체의 정책과 도구에 따를 수 있습니다. 앱 운영자가 별도 서버에 이용자 정보를 저장하는 기능을 추가하면 보관 기간과 삭제 방법을 이 방침에 명시합니다.</p>
-<h3>7. 아동의 개인정보</h3>
+<p>실제 처리 정보는 기기 설정, 지역, 동의 상태 및 Google 서비스 구성에 따라 달라질 수 있습니다. 이용자는 표시되는 동의 화면 및 앱에서 제공하는 개인정보 옵션을 통해 선택을 관리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침</a> 및 <a href="https://support.google.com/admob/answer/6128543?hl=ko" target="_blank" rel="noopener">AdMob 게시자 개인정보 안내</a>를 확인하세요.</p>
+
+<h3>4. 앱 사용 분석(Firebase Analytics)</h3>
+<p>앱은 Google Firebase Analytics를 이용하여 앱 기능이 어떻게 사용되는지 이해하고 앱의 품질과 사용성을 개선할 수 있습니다. 앱에서 기록하도록 구현된 이벤트에는 폴더 선택, 음악 재생 및 일시정지, 셔플 설정, 재생 속도 변경, 수면 타이머 설정 및 프리미엄 구매 화면의 결제 절차 시작 등이 포함될 수 있습니다.</p>
+<p>이벤트에는 기능 상태나 설정값(예: 셔플 사용 여부, 재생 속도, 수면 타이머 설정값, 결제 절차 응답 코드)이 포함될 수 있습니다. 앱에서 구현한 분석 이벤트에는 곡 제목, 음악 파일 경로, 폴더 이름을 포함하지 않도록 구성되어 있습니다. Firebase 및 Google은 앱 인스턴스 식별자, 기기·앱 정보, 사용 이벤트, 대략적인 위치 및 진단 정보 등 서비스를 제공하는 데 필요한 정보를 처리할 수 있습니다. 자동 수집 항목과 처리 방식은 Firebase SDK 및 프로젝트 설정에 따라 달라질 수 있습니다.</p>
+<p>분석 정보는 앱 이용 통계 파악, 기능 개선 및 오류 원인 분석에 사용될 수 있습니다. 자세한 내용은 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보 및 보안 안내</a>와 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 확인하세요.</p>
+
+<h3>5. 앱 안정성 및 오류 진단(Firebase Crashlytics)</h3>
+<p>앱은 Google Firebase Crashlytics를 이용하여 앱 비정상 종료 및 오류를 수집·분석하고 안정성을 개선할 수 있습니다. 이 과정에서 오류 메시지, 스택 추적, 앱 버전, 운영체제 버전, 기기 모델, 앱 상태 및 오류 발생과 관련된 기술 정보가 처리될 수 있습니다.</p>
+<p>Crashlytics 진단 보고서에는 오류 분석에 필요한 기술 정보가 포함될 수 있습니다. 앱 운영자는 진단 데이터에 음악 파일 내용이나 이용자가 선택한 폴더의 콘텐츠를 의도적으로 기록하지 않습니다. 자세한 내용은 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보 및 보안 안내</a>를 확인하세요.</p>
+
+<h3>6. 정보의 공유 및 처리 위탁</h3>
+<p>앱은 광고 제공을 위해 Google AdMob 및 관련 광고 기술 제공업체를 이용하고, 사용 분석과 오류 진단을 위해 Google Firebase Analytics 및 Firebase Crashlytics를 이용합니다. 해당 서비스 제공자는 각 서비스의 제공, 보안, 분석 및 품질 개선을 위해 관련 정보를 처리할 수 있습니다. 각 제공자의 처리 방식과 보관 기간은 해당 제공자의 정책 및 이용 설정에 따릅니다.</p>
+
+<h3>7. 보관 및 삭제</h3>
+<p>기기에 저장된 음악 파일은 이용자의 기기에 남으며 이용자가 직접 관리할 수 있습니다. 앱 설정 및 폴더 접근 권한은 기기 설정이나 앱 데이터 삭제 등을 통해 이용자가 관리할 수 있습니다. AdMob 및 Firebase가 처리하는 정보의 보관 및 삭제는 Google의 정책과 도구, 서비스 설정에 따를 수 있습니다. 앱 운영자가 별도 서버에 이용자 정보를 저장하는 기능은 현재 제공하지 않습니다.</p>
+
+<h3>8. 아동의 개인정보</h3>
 <p>이 앱은 아동을 대상으로 특별히 설계된 앱이 아닙니다. 대상 연령 및 광고 설정은 Google Play Console과 AdMob에 등록된 실제 설정에 맞게 관리합니다.</p>
-<h3>8. 보안 및 방침 변경</h3>
-<p>앱 운영자는 앱에서 관리하는 정보의 무단 접근·변경·공개를 방지하기 위해 합리적인 조치를 취합니다. 앱 기능, 광고 SDK 또는 관련 법령이 변경되면 이 방침을 업데이트하고 이 페이지에 게시합니다.</p>
-<h3>9. 문의</h3>
+
+<h3>9. 보안 및 방침 변경</h3>
+<p>앱 운영자는 앱에서 관리하는 정보의 무단 접근·변경·공개를 방지하기 위해 합리적인 조치를 취합니다. 앱 기능, SDK 설정 또는 관련 법령이 변경되면 이 방침을 업데이트하고 이 페이지에 게시합니다.</p>
+
+<h3>10. 문의</h3>
 <p>개인정보 처리에 관한 질문이나 요청은 <a href="mailto:propar@gmail.com">propar@gmail.com</a>으로 문의해 주세요.</p>
 </section>
+
 <section class="en" lang="en">
 <h2>Privacy Policy</h2>
-<p>Multi Folder Player (“the App”) respects users’ privacy. This policy explains how information may be accessed or processed when you use the App and its Google AdMob advertising features.</p>
-<div class="notice"><b>Important</b><br>The App may access music files and folder information stored on your device, as permitted by Android and your settings, to provide music playback. The Google AdMob SDK may process device and advertising-related information for advertising and measurement.</div>
+<p>Multi Folder Player (“the App”) respects users’ privacy. This policy explains how information may be accessed or processed when you use the App's music playback features and third-party services including Google AdMob, Firebase Analytics, and Firebase Crashlytics.</p>
+<div class="notice"><b>Important</b><br>The App accesses music files and folders selected by the user, as permitted by Android, to provide music playback. Google AdMob may process advertising-related information; Firebase Analytics may process app usage and feature events; and Firebase Crashlytics may process diagnostics relating to errors and app crashes. The App operator does not provide a feature to upload music files or the contents of selected folders to its own server.</div>
+
 <h3>1. App operator and contact</h3>
 <ul><li>App: Multi Folder Player</li><li>Privacy contact: <a href="mailto:propar@gmail.com">propar@gmail.com</a></li></ul>
+
 <h3>2. Device information accessed for app features</h3>
-<p>The App may access relevant media-file and folder information on your device, as permitted by Android and your settings, to display and play music. This access is used to provide music-player functionality.</p>
-<p>If the App sends music-file contents or file lists to a server, this policy must be updated to accurately describe the data, purpose, recipients, and retention period.</p>
-<h3>3. Advertising and third-party services (Google AdMob)</h3>
-<p>The App displays ads using Google Mobile Ads SDK and Google AdMob. Google and its advertising technology providers may process information for ad delivery, frequency management, measurement, fraud prevention, and service improvement, including:</p>
+<p>The App may access music files and folder information on your device, as permitted by Android and your choices, to display and play music. Folder access permissions and music access are used to provide music-player functionality. Music files and the contents of folders selected by users are not uploaded to a server operated by the App operator.</p>
+<p>Some app settings and playback state information may be stored locally on your device to provide app features.</p>
+
+<h3>3. Advertising and consent (Google AdMob and UMP)</h3>
+<p>The App displays ads using Google Mobile Ads SDK and Google AdMob. It may use Google's User Messaging Platform (UMP) to present consent or privacy-choice messages where required by regional rules. Google and its advertising technology providers may process information for ad delivery, frequency management, measurement, fraud prevention, and service improvement, including:</p>
 <ul><li>Advertising IDs and device identifiers</li><li>IP address and approximate location</li><li>Device and app information, operating system, and ad interaction information</li><li>Diagnostics and ad measurement information</li></ul>
-<p>Information actually processed may vary depending on device settings, location, consent choices, and Google service configuration. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob publisher privacy guidance</a>.</p>
-<h3>4. Advertising privacy choices and consent</h3>
-<p>The App may use Google's User Messaging Platform (UMP) to present consent or privacy-choice messages where required by applicable regional privacy rules. You can make choices in the displayed message and, where available, revisit or change them through the App's privacy options.</p>
-<h3>5. Sharing</h3>
-<p>Google and relevant advertising technology providers may process the information described above to provide advertising features. If the App adds other third-party data-sharing features, this policy will be updated to describe them.</p>
-<h3>6. Retention and deletion</h3>
-<p>Music files stored on your device remain on your device and under your control. Retention and deletion of advertising-related information may be governed by Google and relevant advertising providers' policies and tools. If the App adds server-side storage of user information, this policy will be updated with applicable retention periods and deletion procedures.</p>
-<h3>7. Children's privacy</h3>
+<p>Information actually processed may vary depending on device settings, location, consent choices, and Google service configuration. Users can manage their choices through the consent message and privacy options provided in the App, where available. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob publisher privacy guidance</a>.</p>
+
+<h3>4. App usage analytics (Firebase Analytics)</h3>
+<p>The App may use Google Firebase Analytics to understand how app features are used and to improve app quality and usability. Events implemented in the App may include folder selection, music play and pause, shuffle setting changes, playback speed changes, sleep-timer settings, and the start of the premium purchase flow.</p>
+<p>Events may include feature states or setting values, such as whether shuffle is enabled, playback speed, sleep-timer settings, and a billing-flow response code. The custom analytics events implemented in the App are configured not to include track titles, music file paths, or folder names. Firebase and Google may process information needed to provide the service, such as app-instance identifiers, device and app information, usage events, approximate location, and diagnostics. Automatically collected data and processing may vary depending on Firebase SDK and project settings.</p>
+<p>Analytics information may be used to understand app usage, improve features, and analyze issues. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy and security</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+<h3>5. App stability and diagnostics (Firebase Crashlytics)</h3>
+<p>The App may use Google Firebase Crashlytics to collect and analyze app crashes and errors to improve app stability. Information processed may include error messages, stack traces, app version, operating-system version, device model, app state, and technical information related to an error.</p>
+<p>Crashlytics reports may contain technical information needed to diagnose errors. The App operator does not intentionally record music-file contents or the contents of folders selected by users in diagnostic data. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy and security</a>.</p>
+
+<h3>6. Sharing and service providers</h3>
+<p>The App uses Google AdMob and related advertising technology providers to deliver ads, and Google Firebase Analytics and Firebase Crashlytics for usage analytics and error diagnostics. These service providers may process relevant information to provide, secure, analyze, and improve their services. Their processing practices and retention periods are governed by their respective policies and service settings.</p>
+
+<h3>7. Retention and deletion</h3>
+<p>Music files stored on your device remain on your device and under your control. You can manage app settings and folder access permissions through device settings or by clearing app data. Retention and deletion of information processed by AdMob and Firebase may be governed by Google's policies, tools, and service settings. The App operator does not currently provide a feature to store user information on its own server.</p>
+
+<h3>8. Children's privacy</h3>
 <p>The App is not specifically designed for children. The target audience and advertising settings are managed according to the actual settings declared in Google Play Console and AdMob.</p>
-<h3>8. Security and changes</h3>
-<p>The App operator takes reasonable measures to protect information handled by the App against unauthorized access, alteration, or disclosure. This policy may be updated when the App, advertising SDKs, or applicable laws change. Updates will be posted on this page.</p>
-<h3>9. Contact</h3>
+
+<h3>9. Security and changes</h3>
+<p>The App operator takes reasonable measures to protect information handled by the App against unauthorized access, alteration, or disclosure. This policy may be updated when the App, SDK configuration, or applicable laws change. Updates will be posted on this page.</p>
+
+<h3>10. Contact</h3>
 <p>For privacy questions or requests, contact <a href="mailto:propar@gmail.com">propar@gmail.com</a>.</p>
 </section>
 </main>
-<footer><p>Multi Folder Player · Privacy Policy · Last updated: 2026-11-28</p><p>게시 전에 앱의 실제 권한, SDK 설정 및 데이터 흐름과 이 방침이 일치하는지 확인해야 합니다. / Verify this policy against the App's actual permissions, SDK configuration, and data flows before publication.</p></footer>
-</body></html>
+<footer><p>Multi Folder Player · Privacy Policy · Last updated: 2026-11-28</p><p>게시된 내용이 앱의 실제 권한, SDK 설정 및 데이터 흐름과 일치하는지 출시 전에 확인해야 합니다. / Verify this policy against the App's actual permissions, SDK configuration, and data flows before publication.</p></footer>
+</body>
+</html>
