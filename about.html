@@ -74,6 +74,13 @@ h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2;letter-spacing:-.03em;margin
 .extra .iconbox{flex:0 0 43px;margin:0}
 .extra h3{font-size:16px;margin:0 0 5px}
 .extra p{font-size:13px;color:var(--muted);margin:0}
+.manual-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.manual-card{background:linear-gradient(155deg,#15243a,#111b2c);border:1px solid var(--line);border-radius:var(--radius);padding:23px}
+.manual-card h3{font-size:19px;margin:0 0 9px;color:#dceaff}
+.manual-card p{color:var(--muted);font-size:14px;margin:0 0 10px}
+.manual-card ul{color:var(--muted);font-size:14px;margin:0;padding-left:20px}
+.manual-card li{margin:4px 0}
+.manual-card strong{color:#eaf3ff}
 .contact{background:linear-gradient(135deg,#14325a,#172943);border:1px solid #385c87;border-radius:26px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}
 .contact p{color:#ccdaed;margin:8px 0 0}
 footer{padding:28px 0 42px;border-top:1px solid rgba(168,182,203,.16);color:#8fa0b8;font-size:13px}
@@ -86,7 +93,7 @@ footer a{margin-left:16px}
 @media(max-width:560px){
  .wrap{width:min(100% - 28px,var(--max))}.nav{height:66px}.navlinks{gap:12px;font-size:12px}
  .navlinks a:nth-child(2){display:none}.hero{padding:55px 0 40px}.lead{font-size:16px}
- .features,.how,.extras{grid-template-columns:1fr}section{padding:48px 0}
+ .features,.how,.extras,.manual-grid{grid-template-columns:1fr}section{padding:48px 0}
  .contact{display:block;padding:25px}.contact .button{margin-top:18px}
  .demo{padding:14px}.panel{padding:11px}
 }
@@ -104,6 +111,7 @@ footer a{margin-left:16px}
     <nav class="navlinks" aria-label="주요 메뉴">
       <a href="#features">주요 기능</a>
       <a href="#howto">사용 방법</a>
+      <a href="#manual">상세 매뉴얼</a>
       <a href="#contact">문의</a>
     </nav>
   </div>
@@ -155,6 +163,9 @@ footer a{margin-left:16px}
         <article class="card"><div class="iconbox">▥</div><h3>패널 개수 설정</h3><p>기본 5개 패널에서 필요에 따라 5개부터 20개까지 구성할 수 있습니다.</p></article>
         <article class="card"><div class="iconbox">◖</div><h3>블루투스 미디어 조작</h3><p>지원되는 블루투스 이어폰과 차량 미디어 버튼으로 재생을 제어할 수 있습니다.</p></article>
         <article class="card"><div class="iconbox">◷</div><h3>편리한 재생 옵션</h3><p>재생 속도 조절과 수면 타이머 등 음악 감상에 유용한 설정을 제공합니다.</p></article>
+        <article class="card"><div class="iconbox">≈</div><h3>폴더별 이퀄라이저</h3><p>7밴드 EQ, 프리셋, 프리앰프를 폴더 패널마다 독립적으로 설정할 수 있습니다.</p></article>
+        <article class="card"><div class="iconbox">▣</div><h3>홈 화면 위젯</h3><p>1x3 폴더 패널 위젯과 1x2 아이콘 전용 위젯으로 앱을 열지 않고 재생합니다.</p></article>
+        <article class="card"><div class="iconbox">☼</div><h3>다국어 지원</h3><p>한국어, 영어, 일본어, 중국어 등 기기 언어에 맞는 화면과 앱 이름을 제공합니다.</p></article>
       </div>
       <div class="note">일부 편의 기능은 앱 설정 또는 프리미엄 이용 조건에 따라 사용 가능 여부가 달라질 수 있습니다.</div>
     </div>
@@ -183,9 +194,28 @@ footer a{margin-left:16px}
         <h2>나에게 맞는 음악 환경</h2>
       </div>
       <div class="extras">
-        <article class="extra"><div class="iconbox">☾</div><div><h3>화면 테마</h3><p>어두운 테마와 밝은 테마 중 선호하는 화면을 선택할 수 있습니다.</p></div></article>
+        <article class="extra"><div class="iconbox">☾</div><div><h3>화면 테마</h3><p>흰색, 웜베이지, 핑크, 보라색, 진한 블루, 검정 중 선호하는 화면을 선택할 수 있습니다.</p></div></article>
         <article class="extra"><div class="iconbox">⇧</div><div><h3>설정 백업 및 복원</h3><p>지원되는 앱 설정을 파일로 내보내고 다시 가져올 수 있습니다. 폴더 접근 권한은 기기별로 다시 허용해야 할 수 있습니다.</p></div></article>
       </div>
+    </div>
+  </section>
+
+  <section id="manual">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">User manual</div>
+        <h2>기능별 사용 방법</h2>
+        <p>화면의 버튼과 설정을 아래 순서로 사용하면 됩니다.</p>
+      </div>
+      <div class="manual-grid">
+        <article class="manual-card"><h3>폴더 선택과 재생</h3><p>패널의 <strong>x. 폴더</strong> 버튼에서 음악 폴더를 선택한 뒤 가운데 버튼을 누릅니다.</p><ul><li>왼쪽 버튼: 이전 곡</li><li>가운데 버튼: 재생/일시정지</li><li>오른쪽 버튼: 다음 곡</li><li>파일명 영역: 파일 목록 열기</li><li>폴더명 영역: 패널 초기화</li></ul></article>
+        <article class="manual-card" id="settings"><h3>환경설정과 테마</h3><p>환경설정에서 글자 크기, 테마, 패널 수, 음량 제스처 단계를 변경합니다.</p><ul><li>테마: 흰색, 웜베이지, 핑크, 보라색, 진한 블루, 검정</li><li>글자 크기: 80%~130%</li><li>취침 예약: 10~120분, 10분 단위</li><li>광고 버전과 조도 센서 자동 전환은 흰색/검정만 사용</li></ul></article>
+        <article class="manual-card" id="equalizer"><h3>폴더별 EQ</h3><p>패널의 EQ 버튼을 눌러 EQ를 켜고 프리셋 또는 슬라이더를 조절합니다.</p><ul><li>프리셋: 플랫, 댄스, 팝, 재즈, 어쿠스틱, 클래식, 저음 강조, 고음 강조, 음성/어학</li><li>7밴드: 60Hz, 150Hz, 400Hz, 1kHz, 2.4kHz, 6kHz, 14kHz</li><li>프리앰프 기본값: 0dB, 범위: -12dB~+12dB</li><li>EQ는 프리미엄 기능</li></ul></article>
+        <article class="manual-card" id="widgets"><h3>위젯</h3><p>런처에서 위젯을 추가할 때 재생할 폴더 패널을 선택합니다.</p><ul><li><strong>MFP 폴더 패널 위젯 (1x3)</strong>: 폴더명, 파일명, 재생 조작</li><li><strong>MFP 아이콘 전용 위젯 (1x2)</strong>: 이전곡, 재생/정지, 다음곡</li><li>톱니바퀴: 폴더 선택</li><li>배경은 테마, 아이콘은 폴더 컬러 팔레트 적용</li></ul></article>
+        <article class="manual-card"><h3>제스처</h3><p>화면에서 손가락 수와 방향으로 재생을 조절할 수 있습니다.</p><ul><li>한 손가락 좌우: 이전곡/다음곡</li><li>두 손가락 좌우: 선택한 단계만큼 음량 조절</li><li>두 손가락 위아래: 이전/다음 패널 재생</li><li>두 손가락 탭: 재생/일시정지</li><li>세 손가락 스와이프: 전체 패널 재생 시작/중지</li></ul></article>
+        <article class="manual-card"><h3>프리미엄·광고·언어</h3><p>프리미엄 구매 시 EQ, 컬러 팔레트, 고급 테마와 패널 설정을 사용할 수 있습니다.</p><ul><li>광고는 메인 화면 하단 배너만 표시</li><li>전면 광고는 현재 비활성화</li><li>일본어·중국어 기기에서는 해당 언어 앱 이름으로 런처 검색 가능</li><li>지원하지 않는 언어는 영어로 표시</li></ul></article>
+      </div>
+      <div class="note">위젯이 목록에 보이지 않으면 앱을 최신 버전으로 업데이트한 뒤 런처에서 기존 위젯을 삭제하고 다시 추가하세요.</div>
     </div>
   </section>
 
